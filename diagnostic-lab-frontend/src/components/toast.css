@@ -1,0 +1,20 @@
+/* src/components/toast.css */
+.toast-root {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  z-index: 9999;
+}
+.toast {
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(12,24,40,0.12);
+  font-weight:600;
+}
+.toast.info { background:#0b84ff }
+.toast.success { background:#10b981 }
+.toast.error { background:#ef4444 }
